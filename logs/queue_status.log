@@ -1,0 +1,546 @@
+2026-02-18 14:08:48.642 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771448928_4f56525c | queue_length=1 | priority=normal
+2026-02-18 14:12:40.714 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771449160_cb3e2ffe | queue_length=1 | priority=normal
+2026-02-18 14:12:51.897 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771449171_943a474d | queue_length=1 | priority=normal
+2026-02-18 14:24:42.301 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771449882_c274e77b | queue_length=1 | priority=normal
+2026-02-18 14:47:43.780 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771451263_3404704e | queue_length=1 | priority=normal
+2026-02-18 14:49:13.237 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771451353_63fa9124 | queue_length=1 | priority=normal
+2026-02-18 14:52:38.832 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771451558_092ea4f2 | queue_length=1 | priority=normal
+2026-02-18 14:57:20.283 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771451840_302528f0 | queue_length=1 | priority=normal
+2026-02-18 15:01:16.493 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771452076_a05b672b | queue_length=1 | priority=normal
+2026-02-18 15:06:25.697 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771452385_7841ead7 | queue_length=1 | priority=normal
+2026-02-18 15:07:26.246 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771452446_5cd87392 | queue_length=1 | priority=normal
+2026-02-18 15:08:16.805 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771452496_6e524d53 | queue_length=1 | priority=normal
+2026-02-18 15:10:16.037 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771452616_e2212319 | queue_length=1 | priority=normal
+2026-02-18 15:14:32.587 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771452872_b3e84f06 | queue_length=1 | priority=normal
+2026-02-18 15:14:32.596 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771452872_a92f2fed | queue_length=1 | priority=normal
+2026-02-18 15:14:32.603 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771452872_32c16ff6 | queue_length=2 | priority=normal
+2026-02-18 15:20:29.672 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771453229_4c9eefd5 | queue_length=1 | priority=normal
+2026-02-18 15:22:46.575 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771453366_e4484c3d | queue_length=1 | priority=normal
+2026-02-18 15:25:20.622 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771453520_edf49f64 | queue_length=1 | priority=normal
+2026-02-18 15:26:05.448 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771453565_4adf03e3 | queue_length=1 | priority=normal
+2026-02-18 15:27:48.838 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771453668_d3c0e97d | queue_length=1 | priority=normal
+2026-02-18 15:28:50.989 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771453730_d77f0a89 | queue_length=1 | priority=normal
+2026-02-18 15:31:38.173 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771453898_fcfc0adb | queue_length=1 | priority=normal
+2026-02-18 15:34:01.445 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771454041_0959e66e | queue_length=1 | priority=normal
+2026-02-18 15:34:47.884 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771454087_e4045777 | queue_length=1 | priority=normal
+2026-02-18 15:34:47.894 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771454087_cf953a74 | queue_length=1 | priority=normal
+2026-02-18 15:34:47.899 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771454087_366e208f | queue_length=2 | priority=normal
+2026-02-18 15:36:26.417 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771454186_ee410d6b | queue_length=1 | priority=normal
+2026-02-18 15:50:16.348 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771455016_d1bae4db | queue_length=1 | priority=normal
+2026-02-18 15:50:16.357 | INFO     | robotic_arm.queue_status | DUPLICATE_DETECTED | ped=test | card=test | type=move | original_request_id=req_1771455016_d1bae4db
+2026-02-18 15:50:16.365 | INFO     | robotic_arm.queue_status | DUPLICATE_DETECTED | ped=test | card=test | type=move | original_request_id=req_1771455016_d1bae4db
+2026-02-18 15:56:47.483 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771455407_8a7a1199 | queue_length=1 | priority=normal
+2026-02-18 15:56:47.490 | INFO     | robotic_arm.queue_status | DUPLICATE_DETECTED | ped=test | card=test | type=move | original_request_id=req_1771455407_8a7a1199
+2026-02-18 15:56:47.495 | INFO     | robotic_arm.queue_status | DUPLICATE_DETECTED | ped=test | card=test | type=move | original_request_id=req_1771455407_8a7a1199
+2026-02-18 16:12:56.248 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771456376_79c35a74 | queue_length=1 | priority=normal
+2026-02-18 16:13:17.277 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771456397_0e59bcdb | queue_length=1 | priority=normal
+2026-02-19 15:28:18.302 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771540098_6f29396d | queue_length=1 | priority=normal
+2026-02-19 15:30:45.414 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771540245_a56ce338 | queue_length=1 | priority=normal
+2026-02-19 15:31:38.514 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771540298_44ce6e6e | queue_length=1 | priority=normal
+2026-02-19 15:31:40.392 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771540300_a2d96179 | queue_length=1 | priority=normal
+2026-02-19 15:32:00.025 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771540320_f0e72067 | queue_length=1 | priority=normal
+2026-02-19 15:33:12.719 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771540392_98bbff56 | queue_length=1 | priority=normal
+2026-02-19 15:34:04.603 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771540444_6a465013 | queue_length=1 | priority=normal
+2026-02-19 16:13:57.437 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771542837_1c575e3d | queue_length=1 | priority=normal
+2026-02-20 14:05:34.950 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771621534_dbe4ae90 | queue_length=1 | priority=normal
+2026-02-20 14:05:41.223 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771621541_1f05df7b | queue_length=1 | priority=normal
+2026-02-20 14:06:21.393 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771621581_17d241e2 | queue_length=1 | priority=normal
+2026-02-20 14:06:25.143 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771621585_4e912075 | queue_length=1 | priority=normal
+2026-02-20 14:06:41.463 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771621601_5367c7e6 | queue_length=1 | priority=normal
+2026-02-20 14:06:45.000 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771621605_4fc4e401 | queue_length=1 | priority=normal
+2026-02-23 16:14:27.615 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771888467_d82e9f80 | queue_length=1 | priority=normal
+2026-02-24 14:25:52.180 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771968352_fa4e62ce | queue_length=1 | priority=normal
+2026-02-24 14:27:30.137 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771968450_27d39977 | queue_length=1 | priority=normal
+2026-02-24 14:28:23.387 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771968503_8a4ba0d2 | queue_length=1 | priority=normal
+2026-02-24 14:28:23.387 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_ROBOT | card=card_A | action=tap | deviceType=0010 | store=None | env=qa
+2026-02-24 15:27:03.236 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771972023_e209538f | queue_length=1 | priority=normal
+2026-02-24 15:27:03.238 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=AMEX | action=tap | deviceType=0010 | store=None | env=qa
+2026-02-24 15:30:28.217 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771972228_c28f4ad0 | queue_length=1 | priority=normal
+2026-02-24 15:30:28.232 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=AMEX | action=tap | deviceType=0010 | store=None | env=qa
+2026-02-24 15:32:36.497 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771972356_88eafd38 | queue_length=1 | priority=normal
+2026-02-24 15:32:36.497 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=AMEX | action=tap | deviceType=0010 | store=None | env=qa
+2026-02-24 15:34:44.550 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771972484_f09bd1e8 | queue_length=1 | priority=normal
+2026-02-24 15:34:44.552 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=AMEX | action=tap | deviceType=0010 | store=None | env=qa
+2026-02-24 16:02:52.605 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771974172_6487d15e | queue_length=1 | priority=normal
+2026-02-24 16:02:52.606 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=AMEX | action=tap | deviceType=0010 | store=None | env=qa
+2026-02-24 16:27:20.056 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771975640_e18e05b5 | queue_length=1 | priority=normal
+2026-02-24 16:27:20.058 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=AMEX | action=tap | deviceType=None | store=0010 | env=qa
+2026-02-24 16:32:01.749 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771975921_feec1fca | queue_length=1 | priority=normal
+2026-02-24 16:32:01.749 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=AMEX | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-02-24 16:36:02.629 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771976162_0658fb6e | queue_length=1 | priority=normal
+2026-02-24 16:36:02.629 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=AMEX | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-02-24 16:38:48.157 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771976328_5d1f5840 | queue_length=1 | priority=normal
+2026-02-24 16:38:48.157 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=AMEX | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-02-24 16:38:48.172 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getCardPositions | Data=  slot         position                       wayPoint  card
+0    1  initialPosition    220,-170,360,-87.3,0,-118.8  AMEX
+1    1     cardPosition  220,-199.5,360,-87.3,0,-118.8  AMEX
+2    2  initialPosition    220,-177,360,-87.3,0,-118.8  VISA
+3    2     cardPosition  220,-199.5,360,-87.3,0,-118.8  VISA
+2026-02-24 16:42:02.009 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771976522_ad6161c7 | queue_length=1 | priority=normal
+2026-02-24 16:42:02.011 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=AMEX | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-02-24 16:42:02.023 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getCardPositions | Data=Index(['slot', 'position', 'wayPoint', 'card'], dtype='object')
+2026-02-24 16:42:45.892 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1771976565_e90d7677 | queue_length=1 | priority=normal
+2026-02-24 16:42:45.892 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=AMEX | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-02-24 16:42:45.924 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getCardPositions | Data=Index(['slot', 'position', 'waypoint', 'card'], dtype='object')
+2026-02-24 16:42:45.924 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getCardPositions | Data=  slot         position                       waypoint  card
+0    1  initialPosition    220,-170,360,-87.3,0,-118.8  AMEX
+1    1     cardPosition  220,-199.5,360,-87.3,0,-118.8  AMEX
+2026-02-26 10:09:12.014 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772125752_0313d7d0 | queue_length=1 | priority=normal
+2026-02-26 10:09:12.095 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=AMEX | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-02-26 10:09:12.370 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getCardPositions | Data=Index(['slot', 'position', 'waypoint', 'card'], dtype='object')
+2026-02-26 10:09:12.755 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getCardPositions | Data=  slot         position                       waypoint  card
+0    1  initialPosition    220,-170,360,-87.3,0,-118.8  AMEX
+1    1     cardPosition  220,-199.5,360,-87.3,0,-118.8  AMEX
+2026-02-26 10:18:18.162 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772126298_0dbb9cee | queue_length=1 | priority=normal
+2026-02-26 10:18:18.165 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=AMEX | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-02-26 10:18:18.213 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getCardPositions | Data=Index(['slot', 'position', 'waypoint', 'card'], dtype='object')
+2026-02-26 10:18:18.256 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getCardPositions | Data=  slot         position                       waypoint  card
+0    1  initialPosition    220,-170,360,-87.3,0,-118.8  AMEX
+1    1     cardPosition  220,-199.5,360,-87.3,0,-118.8  AMEX
+2026-02-26 10:18:20.077 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772126300_6bc6d12f | queue_length=1 | priority=normal
+2026-02-26 10:18:23.360 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=AMEX | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-02-26 10:18:23.364 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getCardPositions | Data=Index(['slot', 'position', 'waypoint', 'card'], dtype='object')
+2026-02-26 10:18:23.371 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getCardPositions | Data=  slot         position                       waypoint  card
+0    1  initialPosition    220,-170,360,-87.3,0,-118.8  AMEX
+1    1     cardPosition  220,-199.5,360,-87.3,0,-118.8  AMEX
+2026-02-26 14:46:17.290 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772142377_4addab32 | queue_length=1 | priority=normal
+2026-02-26 14:52:04.706 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772142724_249bcb52 | queue_length=1 | priority=normal
+2026-02-26 14:52:14.150 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772142734_c712d1ee | queue_length=1 | priority=normal
+2026-02-26 14:52:15.249 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772142735_e7fa89f4 | queue_length=1 | priority=normal
+2026-02-26 14:52:20.037 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772142740_9680bc72 | queue_length=1 | priority=normal
+2026-02-26 14:53:39.637 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772142819_9d6f89ad | queue_length=1 | priority=normal
+2026-02-26 14:53:42.198 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772142822_6946344d | queue_length=1 | priority=normal
+2026-02-26 14:55:39.298 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772142939_9a59b683 | queue_length=1 | priority=normal
+2026-02-26 14:55:41.046 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772142941_c71c2002 | queue_length=1 | priority=normal
+2026-02-26 14:55:42.986 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772142942_102c7447 | queue_length=1 | priority=normal
+2026-02-26 14:55:46.901 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772142946_656750d5 | queue_length=1 | priority=normal
+2026-02-26 14:55:51.667 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772142951_b0b800af | queue_length=1 | priority=normal
+2026-02-26 14:55:53.079 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772142953_a3f9647d | queue_length=1 | priority=normal
+2026-02-26 14:57:31.266 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772143051_e1d94f3b | queue_length=1 | priority=normal
+2026-02-26 14:57:32.581 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772143052_3146590e | queue_length=1 | priority=normal
+2026-02-26 14:57:45.437 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772143065_ec068b4a | queue_length=1 | priority=normal
+2026-02-26 14:58:21.308 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772143101_e816c168 | queue_length=1 | priority=normal
+2026-02-26 14:58:26.142 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772143106_4f7412c6 | queue_length=1 | priority=normal
+2026-02-26 14:58:27.923 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772143107_d8e31757 | queue_length=1 | priority=normal
+2026-02-26 14:58:31.172 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772143111_54722f88 | queue_length=1 | priority=normal
+2026-02-26 14:58:33.548 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772143113_480b47b1 | queue_length=1 | priority=normal
+2026-02-26 17:02:34.712 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772150554_f4600159 | queue_length=1 | priority=normal
+2026-02-26 17:02:34.714 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=AMEX | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-02-26 17:02:35.658 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772150555_89c19490 | queue_length=1 | priority=normal
+2026-02-26 17:02:45.346 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772150565_8af78c14 | queue_length=2 | priority=normal
+2026-02-26 17:03:10.547 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772150590_5f57ff89 | queue_length=3 | priority=normal
+2026-02-26 17:03:15.784 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772150595_89994eb5 | queue_length=4 | priority=normal
+2026-02-26 17:04:00.059 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772150640_70abd56d | queue_length=5 | priority=normal
+2026-02-26 17:04:19.902 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=AMEX | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-02-26 17:06:05.037 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=AMEX | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-02-26 17:07:50.227 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=AMEX | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-02-26 17:09:35.394 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=AMEX | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-02-26 17:11:20.540 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=AMEX | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-03-02 15:27:05.250 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772490425_dcb593b2 | queue_length=1 | priority=normal
+2026-03-02 15:27:05.256 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=AMEX | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-03-02 15:29:23.095 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772490563_ead59597 | queue_length=1 | priority=normal
+2026-03-02 15:29:23.139 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=AMEX | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-03-03 15:36:30.738 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772577390_e13b2c38 | queue_length=1 | priority=normal
+2026-03-03 15:36:35.814 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772577395_a397f93f | queue_length=1 | priority=normal
+2026-03-03 15:37:28.763 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772577448_135b99c8 | queue_length=1 | priority=normal
+2026-03-03 15:37:45.572 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772577465_905fe94d | queue_length=1 | priority=normal
+2026-03-03 15:38:45.380 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772577525_579ce3ad | queue_length=1 | priority=normal
+2026-03-03 15:39:31.217 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772577571_e35197e7 | queue_length=1 | priority=normal
+2026-03-03 15:39:32.483 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772577572_03726520 | queue_length=1 | priority=normal
+2026-03-03 15:39:35.250 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772577575_fc98d4ff | queue_length=1 | priority=normal
+2026-03-03 15:39:37.759 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772577577_6d6dc2f2 | queue_length=1 | priority=normal
+2026-03-03 15:39:52.406 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772577592_d86c8759 | queue_length=1 | priority=normal
+2026-03-03 15:40:00.065 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772577600_0b7b3ecb | queue_length=1 | priority=normal
+2026-03-03 15:40:05.735 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772577605_a40f3781 | queue_length=1 | priority=normal
+2026-03-03 15:40:12.641 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772577612_dcb33ebc | queue_length=1 | priority=normal
+2026-03-03 15:40:14.897 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772577614_0b5ce175 | queue_length=1 | priority=normal
+2026-03-03 15:58:45.528 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772578725_013142f9 | queue_length=1 | priority=normal
+2026-03-03 15:58:53.589 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772578733_58ddb96e | queue_length=1 | priority=normal
+2026-03-03 15:58:56.000 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772578736_3efd118f | queue_length=1 | priority=normal
+2026-03-04 10:10:38.980 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772644238_49d7c329 | queue_length=1 | priority=normal
+2026-03-04 10:10:58.997 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=AMEX | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-03-04 14:50:25.878 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772661025_a20d501e | queue_length=1 | priority=normal
+2026-03-04 14:50:45.899 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=VISA | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-03-04 14:51:02.227 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772661062_3a664a78 | queue_length=1 | priority=normal
+2026-03-04 14:51:22.246 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=VISA | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-03-04 15:08:43.962 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662123_f9acd004 | queue_length=1 | priority=normal
+2026-03-04 15:08:45.037 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662125_461d2bd6 | queue_length=1 | priority=normal
+2026-03-04 15:08:50.289 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662130_5b393099 | queue_length=2 | priority=normal
+2026-03-04 15:08:56.809 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662136_27f4293e | queue_length=3 | priority=normal
+2026-03-04 15:09:00.363 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662140_79ac7e48 | queue_length=4 | priority=normal
+2026-03-04 15:09:03.981 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=VISA | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-03-04 15:09:29.113 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=VISA | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-03-04 15:09:54.614 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=VISA | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-03-04 15:10:20.633 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=VISA | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-03-04 15:10:45.792 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=VISA | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-03-04 15:11:02.194 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662262_a2768ebc | queue_length=1 | priority=normal
+2026-03-04 15:11:05.382 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662265_c733c874 | queue_length=1 | priority=normal
+2026-03-04 15:11:10.259 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662270_35b5e173 | queue_length=2 | priority=normal
+2026-03-04 15:11:16.038 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662276_5c34169d | queue_length=3 | priority=normal
+2026-03-04 15:11:22.203 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=VISA | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-03-04 15:11:47.407 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=VISA | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-03-04 15:12:26.258 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662346_f97c4b12 | queue_length=1 | priority=normal
+2026-03-04 15:12:31.686 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662351_9caa45a9 | queue_length=1 | priority=normal
+2026-03-04 15:12:35.379 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662355_77b70fb9 | queue_length=2 | priority=normal
+2026-03-04 15:12:46.270 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=VISA | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-03-04 15:12:58.137 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662378_266297a5 | queue_length=2 | priority=normal
+2026-03-04 15:13:03.568 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662383_6f71351f | queue_length=3 | priority=normal
+2026-03-04 15:13:07.256 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662387_06122c68 | queue_length=4 | priority=normal
+2026-03-04 15:13:11.429 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=VISA | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-03-04 15:13:12.129 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662392_e60fccdb | queue_length=5 | priority=normal
+2026-03-04 15:13:36.548 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=VISA | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-03-04 15:14:29.116 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662469_61252887 | queue_length=1 | priority=normal
+2026-03-04 15:14:30.443 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662470_f1b70ef4 | queue_length=1 | priority=normal
+2026-03-04 15:14:38.534 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662478_37dddd80 | queue_length=2 | priority=normal
+2026-03-04 15:14:42.772 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662482_15dffebf | queue_length=3 | priority=normal
+2026-03-04 15:14:46.539 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662486_e17ffb60 | queue_length=4 | priority=normal
+2026-03-04 15:14:49.134 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=amex | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-03-04 15:15:14.240 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=amex | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-03-04 15:15:39.478 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=VISA | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-03-04 15:16:36.223 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662596_470e7b10 | queue_length=1 | priority=normal
+2026-03-04 15:16:39.030 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662599_db981ce8 | queue_length=1 | priority=normal
+2026-03-04 15:16:41.436 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662601_1f7e4c05 | queue_length=2 | priority=normal
+2026-03-04 15:16:46.650 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662606_cdc1e148 | queue_length=3 | priority=normal
+2026-03-04 15:16:49.223 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662609_7a42830c | queue_length=4 | priority=normal
+2026-03-04 15:16:51.762 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662611_61b1c176 | queue_length=5 | priority=normal
+2026-03-04 15:16:53.994 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662613_db9bc997 | queue_length=6 | priority=normal
+2026-03-04 15:16:53.995 | WARNING  | robotic_arm.queue_status | QUEUE_BUILDUP | queued_requests=6 | oldest_age=24.6s
+2026-03-04 15:16:56.238 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=VISA | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-03-04 15:16:56.349 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662616_a8f9df56 | queue_length=7 | priority=normal
+2026-03-04 15:16:56.350 | WARNING  | robotic_arm.queue_status | QUEUE_BUILDUP | queued_requests=7 | oldest_age=26.9s
+2026-03-04 15:16:58.759 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662618_9ff18fc3 | queue_length=8 | priority=normal
+2026-03-04 15:16:58.760 | WARNING  | robotic_arm.queue_status | QUEUE_BUILDUP | queued_requests=8 | oldest_age=29.3s
+2026-03-04 15:17:21.347 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=amex | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-03-04 15:17:51.035 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662671_281aff96 | queue_length=1 | priority=normal
+2026-03-04 15:17:55.737 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662675_caba72cb | queue_length=1 | priority=normal
+2026-03-04 15:17:59.889 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662679_46c558d6 | queue_length=2 | priority=normal
+2026-03-04 15:18:01.954 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662681_79caa0cd | queue_length=3 | priority=normal
+2026-03-04 15:18:11.037 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=amex | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-03-04 15:18:27.538 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662707_a8855c89 | queue_length=3 | priority=normal
+2026-03-04 15:18:36.144 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=VISA | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-03-04 15:18:47.604 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772662727_ec90d3de | queue_length=3 | priority=normal
+2026-03-04 15:19:01.242 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=amex | action=tap | deviceType=M440 | store=0010 | env=qa
+2026-03-06 15:34:22.449 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772836462_50cf52be | queue_length=1 | priority=normal
+2026-03-06 15:35:47.440 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772836547_94375afa | queue_length=1 | priority=normal
+2026-03-06 15:40:12.145 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772836812_60616b21 | queue_length=1 | priority=normal
+2026-03-06 15:50:08.197 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772837408_6db6a121 | queue_length=1 | priority=normal
+2026-03-06 15:51:12.198 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772837472_41957bae | queue_length=1 | priority=normal
+2026-03-06 15:52:31.433 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772837551_4d72ac9c | queue_length=1 | priority=normal
+2026-03-06 15:53:09.276 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772837589_ea7a908c | queue_length=1 | priority=normal
+2026-03-06 15:56:47.025 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772837807_375386f4 | queue_length=1 | priority=normal
+2026-03-06 16:13:45.385 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772838825_66785d1c | queue_length=1 | priority=normal
+2026-03-06 16:17:06.403 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1772839026_fde9f18a | queue_length=1 | priority=normal
+2026-03-09 13:26:55.976 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773088015_cbb54947 | queue_length=1 | priority=normal
+2026-03-09 13:31:44.109 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773088304_30016a55 | queue_length=1 | priority=normal
+2026-03-09 15:07:00.930 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773094020_fd9e7bfa | queue_length=1 | priority=normal
+2026-03-09 15:07:43.089 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773094063_32353f3a | queue_length=1 | priority=normal
+2026-03-09 15:08:17.759 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773094097_15e42164 | queue_length=1 | priority=normal
+2026-03-09 15:08:37.785 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getCardSlot | Data=Found slot for card {card}: {matches.iat[0]}
+2026-03-09 15:08:37.785 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getCardSlot | Data=Found slot for card {card}: {slot}
+2026-03-09 15:08:37.785 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=visa | action=tap | deviceType=m440 | store=0010 | env=qa
+2026-03-09 15:11:31.538 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773094291_6ce3208e | queue_length=1 | priority=normal
+2026-03-09 15:11:51.553 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getCardSlot | Data=Found slot for card visa: 2
+2026-03-09 15:11:51.553 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getCardSlot | Data=Found slot for card {card}: {slot}
+2026-03-09 15:11:51.553 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getCardSlot | Data=Found slot for card visa: 2
+2026-03-09 15:11:51.553 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=visa | action=tap | deviceType=m440 | store=0010 | env=qa
+2026-03-10 14:37:48.969 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773178668_1d7bf018 | queue_length=1 | priority=normal
+2026-03-10 14:38:10.228 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getCardSlot | Data=Found slot for card visa: 2
+2026-03-10 14:38:10.371 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getCardSlotPositions | Data=Found slot positions for 2: getCardSlotPositions=
+                      position                     waypoint
+3      cardRoboInitialPosition  240,-170,360,-87.3,0,-118.8
+4       cardRoboPickUpPosition  250,-170,360,-87.3,0,-118.8
+5  cardRoboAfterPickUpPosition  260,-170,360,-87.3,0,-118.8
+2026-03-10 14:38:10.386 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=visa | action=tap | deviceType=m440 | store=0010 | env=qa
+2026-03-10 14:42:48.254 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773178968_9ab635d5 | queue_length=1 | priority=normal
+2026-03-10 14:43:08.304 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getCardSlot | Data=Found slot for card visa: 2
+2026-03-10 14:43:08.319 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getCardSlotPositions | Data=Found slot positions for 2: getCardSlotPositions=
+                      position                     waypoint
+3      cardRoboInitialPosition  240,-170,360,-87.3,0,-118.8
+4       cardRoboPickUpPosition  250,-170,360,-87.3,0,-118.8
+5  cardRoboAfterPickUpPosition  260,-170,360,-87.3,0,-118.8
+2026-03-10 14:43:08.319 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=visa | action=tap | deviceType=m440 | store=0010 | env=qa
+2026-03-10 14:43:36.688 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773179016_033dd25e | queue_length=1 | priority=normal
+2026-03-10 14:43:40.884 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773179020_8643a240 | queue_length=1 | priority=normal
+2026-03-10 14:43:49.633 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773179029_8bbcfa3e | queue_length=2 | priority=normal
+2026-03-10 14:43:50.606 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773179030_22669616 | queue_length=3 | priority=normal
+2026-03-10 14:43:56.695 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getCardSlot | Data=Found slot for card visa: 2
+2026-03-10 14:43:56.695 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getCardSlotPositions | Data=Found slot positions for 2: getCardSlotPositions=
+                      position                     waypoint
+3      cardRoboInitialPosition  240,-170,360,-87.3,0,-118.8
+4       cardRoboPickUpPosition  250,-170,360,-87.3,0,-118.8
+5  cardRoboAfterPickUpPosition  260,-170,360,-87.3,0,-118.8
+2026-03-10 14:43:56.695 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=visa | action=tap | deviceType=m440 | store=0010 | env=qa
+2026-03-10 14:44:21.872 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getCardSlot | Data=Found slot for card visa: 2
+2026-03-10 14:44:21.883 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getCardSlotPositions | Data=Found slot positions for 2: getCardSlotPositions=
+                      position                     waypoint
+3      cardRoboInitialPosition  240,-170,360,-87.3,0,-118.8
+4       cardRoboPickUpPosition  250,-170,360,-87.3,0,-118.8
+5  cardRoboAfterPickUpPosition  260,-170,360,-87.3,0,-118.8
+2026-03-10 14:44:21.885 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=visa | action=tap | deviceType=m440 | store=0010 | env=qa
+2026-03-10 14:44:47.022 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getCardSlot | Data=Found slot for card amex: 1
+2026-03-10 14:44:47.022 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getCardSlotPositions | Data=Found slot positions for 1: getCardSlotPositions=
+                      position                     waypoint
+0      cardRoboInitialPosition  210,-170,360,-87.3,0,-118.8
+1       cardRoboPickUpPosition  220,-170,360,-87.3,0,-118.8
+2  cardRoboAfterPickUpPosition  230,-170,360,-87.3,0,-118.8
+2026-03-10 14:44:47.022 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=amex | action=tap | deviceType=m440 | store=0010 | env=qa
+2026-03-10 14:45:12.113 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getCardSlot | Data=Found slot for card amex: 1
+2026-03-10 14:45:12.126 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getCardSlotPositions | Data=Found slot positions for 1: getCardSlotPositions=
+                      position                     waypoint
+0      cardRoboInitialPosition  210,-170,360,-87.3,0,-118.8
+1       cardRoboPickUpPosition  220,-170,360,-87.3,0,-118.8
+2  cardRoboAfterPickUpPosition  230,-170,360,-87.3,0,-118.8
+2026-03-10 14:45:12.129 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=amex | action=tap | deviceType=m440 | store=0010 | env=qa
+2026-03-10 14:56:10.696 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773179770_3a52465a | queue_length=1 | priority=normal
+2026-03-10 14:56:30.721 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getCardSlot | Data=Found slot for card amex: 1
+2026-03-10 14:56:30.738 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getCardSlotPositions | Data=Found slot positions for 1
+2026-03-10 14:56:30.738 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=amex | action=tap | deviceType=m440 | store=0010 | env=qa
+2026-03-11 16:26:05.657 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773271565_b3f46c4e | queue_length=1 | priority=normal
+2026-03-11 16:26:25.701 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Data=Found slot: 1for card: amex
+2026-03-11 16:29:01.401 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773271741_3a2b7269 | queue_length=1 | priority=normal
+2026-03-11 16:29:21.433 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Data=Found slot: 1 for card: amex
+2026-03-11 16:31:11.699 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773271871_9754d775 | queue_length=1 | priority=normal
+2026-03-11 16:31:31.714 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Data=Found slot: 1 for card: amex
+2026-03-11 16:35:22.172 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773272122_2c1fa72c | queue_length=1 | priority=normal
+2026-03-11 16:35:42.189 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Data=Found slot: 1 for card: amex
+2026-03-11 16:37:32.918 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773272252_d20bce23 | queue_length=1 | priority=normal
+2026-03-11 17:04:12.017 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773273852_a908786e | queue_length=1 | priority=normal
+2026-03-11 17:05:32.620 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773273932_6a7204c0 | queue_length=1 | priority=normal
+2026-03-11 17:05:52.643 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Data=Found slot: 1 for card: amex
+2026-03-11 17:09:48.635 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773274188_959a1806 | queue_length=1 | priority=normal
+2026-03-11 17:10:08.642 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Data=Found slot: 1 for card: amex
+2026-03-11 17:11:35.984 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773274295_ae3bfd80 | queue_length=1 | priority=normal
+2026-03-11 17:11:56.002 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Data=Found slot: 1 for card: amex
+2026-03-11 17:12:47.149 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773274367_7028c1d5 | queue_length=1 | priority=normal
+2026-03-11 17:13:07.159 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Data=Found slot: 1 for card: amex
+2026-03-11 17:13:07.159 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getPED | Data=inside method
+2026-03-11 17:13:48.784 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773274428_2b63025d | queue_length=1 | priority=normal
+2026-03-11 17:14:08.791 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Data=Found slot: 1 for card: amex
+2026-03-11 17:14:08.791 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getPED | Data=inside method
+2026-03-11 17:15:41.450 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773274541_3ee0958d | queue_length=1 | priority=normal
+2026-03-11 17:16:01.477 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Data=Found slot: 1 for card: amex
+2026-03-11 17:16:01.477 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getPED | Data=inside method
+2026-03-11 17:17:10.753 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773274630_b15b9727 | queue_length=1 | priority=normal
+2026-03-11 17:17:30.768 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Data=Found slot: 1 for card: amex
+2026-03-11 17:17:30.768 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getPED | Data=inside method
+2026-03-11 17:17:30.768 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getPED | Data=Found PED position: 4 for store: 1051and env: qa
+2026-03-12 13:58:19.436 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773349099_c856dace | queue_length=1 | priority=normal
+2026-03-12 13:58:39.553 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Data=Found slot: 1 for card: amex
+2026-03-12 13:58:39.616 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getPED | Data=inside method
+2026-03-12 13:58:39.616 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getPED | Data=Found PED position: 4 for store: 1051 and env: qa
+2026-03-12 14:01:37.482 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773349297_23e91a8b | queue_length=1 | priority=normal
+2026-03-12 14:01:57.513 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Data=Found slot: 1 for card: amex
+2026-03-12 14:01:57.513 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getPED | Data=inside method
+2026-03-12 14:01:57.523 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getPED | Data=Found PED position: 4 for store: 1051 and env: qa
+2026-03-12 14:09:02.975 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773349742_9869f011 | queue_length=1 | priority=normal
+2026-03-12 14:09:23.007 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=amex | action=insert | deviceType=m440 | store=1051 | env=qa
+2026-03-12 14:09:23.015 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Data=Found slot: 1 for card: amex
+2026-03-12 14:09:23.023 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getPED | Data=Found PED position: 4 for store: 1051 and env: qa
+2026-03-12 14:10:35.062 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773349835_7ca14e10 | queue_length=1 | priority=normal
+2026-03-12 14:10:55.079 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=amex | action=insert | deviceType=m440 | store=1051 | env=qa
+2026-03-12 14:10:55.079 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Data=Found slot: 1 for card: amex
+2026-03-12 14:10:55.079 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getPED | Data=Found PED position: 4 for store: 1051 and env: qa
+2026-03-12 14:12:38.714 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773349958_cbd3a2ef | queue_length=1 | priority=normal
+2026-03-12 14:12:58.734 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=amex | action=insert | deviceType=m440 | store=1051 | env=qa
+2026-03-12 14:12:58.734 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Data=Found slot: 1 for card: amex
+2026-03-12 14:12:58.734 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getPED | Data=Found PED position: 4 for store: 1051 and env: qa
+2026-03-12 14:15:04.125 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773350104_f02fc840 | queue_length=1 | priority=normal
+2026-03-12 14:15:24.141 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=amex | action=insert | deviceType=m440 | store=1051 | env=qa
+2026-03-12 14:15:24.141 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Data=Found slot: 1 for card: amex
+2026-03-12 14:15:24.141 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getPED | Data=Found PED position: 4 for store: 1051 and env: qa
+2026-03-12 14:22:18.360 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773350538_ffc82224 | queue_length=1 | priority=normal
+2026-03-12 14:22:38.383 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=amex | action=insert | deviceType=m440 | store=1051 | env=qa
+2026-03-12 14:22:38.383 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Data=Found slot: 1 for card: amex
+2026-03-12 14:22:38.391 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getPED | Data=Found PED position: 4 for store: 1051 and env: qa
+2026-03-12 14:22:58.314 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773350578_01418e8c | queue_length=1 | priority=normal
+2026-03-12 14:23:18.331 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=amex | action=insert | deviceType=m440 | store=1051 | env=qa
+2026-03-12 14:23:18.340 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Data=Found slot: 1 for card: amex
+2026-03-12 14:23:18.345 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getPED | Data=Found PED position: 4 for store: 1051 and env: qa
+2026-03-12 15:03:37.434 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773353017_38170ca8 | queue_length=1 | priority=normal
+2026-03-12 15:03:57.453 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=amex | action=insert | deviceType=m440 | store=1051 | env=qa
+2026-03-12 15:03:57.459 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Data=Found slot: 1 for card: amex
+2026-03-12 15:03:57.469 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getPED | Data=Found PED position: 4 for store: 1051 and env: qa
+2026-03-12 15:05:57.510 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773353157_5aa17606 | queue_length=1 | priority=normal
+2026-03-12 15:06:17.518 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=amex | action=insert | deviceType=m440 | store=1051 | env=qa
+2026-03-12 15:06:17.522 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Data=Found slot: 1 for card: amex
+2026-03-12 15:06:17.522 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getPED | Data=Found PED position: 4 for store: 1051 and env: qa
+2026-03-12 15:07:10.324 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773353230_59a3513e | queue_length=1 | priority=normal
+2026-03-12 15:07:30.329 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=amex | action=insert | deviceType=m440 | store=1051 | env=qa
+2026-03-12 15:07:30.335 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Data=Found slot: 1 for card: amex
+2026-03-12 15:07:30.335 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getPED | Data=Found PED position: 4 for store: 1051 and env: qa
+2026-03-12 15:08:58.556 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773353338_d4e8c77b | queue_length=1 | priority=normal
+2026-03-12 15:09:18.585 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=amex | action=insert | deviceType=m440 | store=1051 | env=qa
+2026-03-12 15:09:18.585 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Data=Found slot: 1 for card: amex
+2026-03-12 15:09:18.585 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getPED | Data=Found PED position: 4 for store: 1051 and env: qa
+2026-03-12 15:09:18.585 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=insertAction | Data=inside insertAction in main
+2026-03-12 15:10:25.116 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773353425_d4eeb223 | queue_length=1 | priority=normal
+2026-03-12 15:10:45.131 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=amex | action=insert | deviceType=m440 | store=1051 | env=qa
+2026-03-12 15:10:45.131 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Data=Found slot: 1 for card: amex
+2026-03-12 15:10:45.131 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getPED | Data=Found PED position: 4 for store: 1051 and env: qa
+2026-03-12 15:10:45.131 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=insertAction | Data=inside insertAction in main
+2026-03-12 15:11:50.288 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773353510_8809864c | queue_length=1 | priority=normal
+2026-03-12 15:12:10.304 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=amex | action=insert | deviceType=m440 | store=1051 | env=qa
+2026-03-12 15:12:10.304 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Data=Found slot: 1 for card: amex
+2026-03-12 15:12:10.320 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getPED | Data=Found PED position: 4 for store: 1051 and env: qa
+2026-03-12 15:12:10.320 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=insertAction | Data=inside insertAction in main
+2026-03-12 15:14:08.758 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773353648_6613baf5 | queue_length=1 | priority=normal
+2026-03-12 15:14:28.784 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=amex | action=insert | deviceType=m440 | store=1051 | env=qa
+2026-03-12 15:14:28.784 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Data=Found slot: 1 for card: amex
+2026-03-12 15:14:28.800 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getPED | Data=Found PED position: 4 for store: 1051 and env: qa
+2026-03-12 15:14:28.800 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=insertAction | Data=inside insertAction in main
+2026-03-12 15:14:28.800 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=insertAction | Data=inside insertAction
+2026-03-12 15:15:16.930 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773353716_d37e6c0d | queue_length=1 | priority=normal
+2026-03-12 15:15:36.948 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=amex | action=insert | deviceType=m440 | store=1051 | env=qa
+2026-03-12 15:15:36.948 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Data=Found slot: 1 for card: amex
+2026-03-12 15:15:36.961 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getPED | Data=Found PED position: 4 for store: 1051 and env: qa
+2026-03-12 15:15:36.961 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=insertAction | Data=inside insertAction in main
+2026-03-12 15:15:36.964 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=insertAction | Data=inside insertAction
+2026-03-12 15:15:37.106 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=insertAction | Data=Empty DataFrame
+Columns: [position, waypoint]
+Index: []
+2026-03-12 15:15:37.122 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=insertAction | Data=Empty DataFrame
+Columns: [position, waypoint]
+Index: []
+2026-03-12 15:18:47.739 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773353927_3d8d2ac8 | queue_length=1 | priority=normal
+2026-03-12 15:19:07.758 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=amex | action=insert | deviceType=m440 | store=1051 | env=qa
+2026-03-12 15:19:07.758 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Data=Found slot: 1 for card: amex
+2026-03-12 15:19:07.758 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getPED | Data=Found PED position: 4 for store: 1051 and env: qa
+2026-03-12 15:19:07.758 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=insertAction | Data=inside insertAction in main
+2026-03-12 15:19:07.758 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=insertAction | Data=inside insertAction
+2026-03-12 15:19:07.821 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=insertAction | Data=                                            position                                           waypoint
+0         Found slot positions for approachSlotAngle  Found slot positions for 100.069256, 2.553616,...
+1        Found slot positions for reachForCardInSlot  Found slot positions for x=-32.6, y=309.6, z=1...
+2          Found slot positions for pullCardFromSlot  Found slot positions for x=-36.4, y=240, z=134...
+3  Found slot positions for apporachSlotOnDeviceL...  Found slot positions for 100.100024, -15.59997...
+4            Found slot positions for KeepCardInSlot  Found slot positions for x=-32.6, y=309.6, z=1...
+5          Found slot positions for moveAwayfromSlot  Found slot positions for x=-32.6, y=309.6, z=1...
+6       Found slot positions for resetToHomePosition  Found slot positions for 1.899985,2.553616, -4...
+2026-03-12 15:19:07.821 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=insertAction | Data=Empty DataFrame
+Columns: [position, waypoint]
+Index: []
+2026-03-12 15:26:01.116 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773354361_a99594e4 | queue_length=1 | priority=normal
+2026-03-12 15:26:21.142 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=amex | action=insert | deviceType=m440 | store=1051 | env=qa
+2026-03-12 15:26:21.158 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Info=Found slot: 1 for card: amex
+2026-03-12 15:26:21.181 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=insertAction | Info=inside insertAction
+2026-03-12 15:26:21.190 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=insertAction | Info=                                            position                                           waypoint
+0         Found slot positions for approachSlotAngle  Found slot positions for 100.069256, 2.553616,...
+1        Found slot positions for reachForCardInSlot  Found slot positions for x=-32.6, y=309.6, z=1...
+2          Found slot positions for pullCardFromSlot  Found slot positions for x=-36.4, y=240, z=134...
+3  Found slot positions for apporachSlotOnDeviceL...  Found slot positions for 100.100024, -15.59997...
+4            Found slot positions for KeepCardInSlot  Found slot positions for x=-32.6, y=309.6, z=1...
+5          Found slot positions for moveAwayfromSlot  Found slot positions for x=-32.6, y=309.6, z=1...
+6       Found slot positions for resetToHomePosition  Found slot positions for 1.899985,2.553616, -4...
+2026-03-12 15:26:21.222 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=insertAction | Info=Empty DataFrame
+Columns: [position, waypoint]
+Index: []
+2026-03-12 15:27:00.179 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773354420_9ddd76b6 | queue_length=1 | priority=normal
+2026-03-12 15:27:20.210 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=amex | action=insert | deviceType=m440 | store=1051 | env=qa
+2026-03-12 15:27:20.213 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Info=Found slot: 1 for card: amex
+2026-03-12 15:27:20.213 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=insertAction | Info=inside insertAction
+2026-03-12 15:27:20.226 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=insertAction | Info=                                            position                                           waypoint
+0         Found slot positions for approachSlotAngle  Found slot positions for 100.069256, 2.553616,...
+1        Found slot positions for reachForCardInSlot  Found slot positions for x=-32.6, y=309.6, z=1...
+2          Found slot positions for pullCardFromSlot  Found slot positions for x=-36.4, y=240, z=134...
+3  Found slot positions for apporachSlotOnDeviceL...  Found slot positions for 100.100024, -15.59997...
+4            Found slot positions for KeepCardInSlot  Found slot positions for x=-32.6, y=309.6, z=1...
+5          Found slot positions for moveAwayfromSlot  Found slot positions for x=-32.6, y=309.6, z=1...
+6       Found slot positions for resetToHomePosition  Found slot positions for 1.899985,2.553616, -4...
+2026-03-12 15:27:20.226 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=insertAction | Info=Empty DataFrame
+Columns: [position, waypoint]
+Index: []
+2026-03-12 15:27:37.166 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773354457_54a07fbd | queue_length=1 | priority=normal
+2026-03-12 15:27:57.197 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=amex | action=insert | deviceType=m440 | store=1051 | env=qa
+2026-03-12 15:27:57.207 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Info=Found slot: 1 for card: amex
+2026-03-12 15:27:57.213 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=insertAction | Info=inside insertAction
+2026-03-12 15:27:57.228 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=insertAction | Info=                                            position                                           waypoint
+0         Found slot positions for approachSlotAngle  Found slot positions for 100.069256, 2.553616,...
+1        Found slot positions for reachForCardInSlot  Found slot positions for x=-32.6, y=309.6, z=1...
+2          Found slot positions for pullCardFromSlot  Found slot positions for x=-36.4, y=240, z=134...
+3  Found slot positions for apporachSlotOnDeviceL...  Found slot positions for 100.100024, -15.59997...
+4            Found slot positions for KeepCardInSlot  Found slot positions for x=-32.6, y=309.6, z=1...
+5          Found slot positions for moveAwayfromSlot  Found slot positions for x=-32.6, y=309.6, z=1...
+6       Found slot positions for resetToHomePosition  Found slot positions for 1.899985,2.553616, -4...
+2026-03-12 15:27:57.235 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=insertAction | Info=Empty DataFrame
+Columns: [position, waypoint]
+Index: []
+2026-03-12 15:29:03.338 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773354543_ea278df3 | queue_length=1 | priority=normal
+2026-03-12 15:29:23.353 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=amex | action=insert | deviceType=m440 | store=1051 | env=qa
+2026-03-12 15:29:23.353 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Info=Found slot: 1 for card: amex
+2026-03-12 15:29:23.369 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=insertAction | Info=                                            position                                           waypoint
+0         Found slot positions for approachSlotAngle  Found slot positions for 100.069256, 2.553616,...
+1        Found slot positions for reachForCardInSlot  Found slot positions for x=-32.6, y=309.6, z=1...
+2          Found slot positions for pullCardFromSlot  Found slot positions for x=-36.4, y=240, z=134...
+3  Found slot positions for apporachSlotOnDeviceL...  Found slot positions for 100.100024, -15.59997...
+4            Found slot positions for KeepCardInSlot  Found slot positions for x=-32.6, y=309.6, z=1...
+5          Found slot positions for moveAwayfromSlot  Found slot positions for x=-32.6, y=309.6, z=1...
+6       Found slot positions for resetToHomePosition  Found slot positions for 1.899985,2.553616, -4...
+2026-03-12 15:29:23.385 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=insertAction | Info=Empty DataFrame
+Columns: [position, waypoint]
+Index: []
+2026-03-12 15:31:48.541 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773354708_36bcbad6 | queue_length=1 | priority=normal
+2026-03-12 15:32:08.559 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=amex | action=insert | deviceType=m440 | store=1051 | env=qa
+2026-03-12 15:32:08.567 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Info=Found slot: 1 for card: amex
+2026-03-12 15:34:38.026 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773354878_d873e5ea | queue_length=1 | priority=normal
+2026-03-12 15:34:58.046 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=amex | action=insert | deviceType=m440 | store=1051 | env=qa
+2026-03-12 15:34:58.046 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Info=Found slot: 1 for card: amex
+2026-03-12 15:34:58.057 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Info=Found PED position: 4 for store: 1051and env: qa
+2026-03-12 15:34:58.062 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=insertAction | Info=                                            position                                           waypoint
+0         Found slot positions for approachSlotAngle  Found slot positions for 100.069256, 2.553616,...
+1        Found slot positions for reachForCardInSlot  Found slot positions for x=-32.6, y=309.6, z=1...
+2          Found slot positions for pullCardFromSlot  Found slot positions for x=-36.4, y=240, z=134...
+3  Found slot positions for apporachSlotOnDeviceL...  Found slot positions for 100.100024, -15.59997...
+4            Found slot positions for KeepCardInSlot  Found slot positions for x=-32.6, y=309.6, z=1...
+5          Found slot positions for moveAwayfromSlot  Found slot positions for x=-32.6, y=309.6, z=1...
+6       Found slot positions for resetToHomePosition  Found slot positions for 1.899985,2.553616, -4...
+2026-03-12 15:34:58.078 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=insertAction | Info=                                      position                                           waypoint
+0  Found PED positions for movetoPEDLevelAngle  Found PED positions for 100.069256, 2.553616, ...
+1     Found PED positions for approachPEDAngle  Found PED positions for 0.808123, -15.599979, ...
+2      Found PED positions for insertCardinPED  Found PED positions for x=267.3, y=152.1, z=15...
+3  Found PED positions for withdrawCardFromPED  Found PED positions for x=183.5, y=102.1, z=15...
+2026-03-12 15:37:30.601 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773355050_90b2ef33 | queue_length=1 | priority=normal
+2026-03-12 15:37:50.611 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=amex | action=insert | deviceType=m440 | store=1051 | env=qa
+2026-03-12 15:37:50.611 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Info=Found slot: 1 for card: amex
+2026-03-12 15:37:50.620 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Info=Found PED position: 4 for store: 1051and env: qa
+2026-03-12 15:37:50.627 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=insertAction | Info=Found slot positions for                          position                                           waypoint
+0               approachSlotAngle  100.069256, 2.553616, -4.397165, -174.286599, ...
+1              reachForCardInSlot  x=-32.6, y=309.6, z=134.3, roll=-91.4, pitch=0...
+2                pullCardFromSlot  x=-36.4, y=240, z=134.8, roll=-91, pitch=0.5, ...
+3  apporachSlotOnDeviceLevelAngle  100.100024, -15.599979, 5.400013, -177.699995,...
+4                  KeepCardInSlot  x=-32.6, y=309.6, z=134.3, roll=-91.4, pitch=0...
+5                moveAwayfromSlot  x=-32.6, y=309.6, z=134.3, roll=-91.4, pitch=0...
+6             resetToHomePosition  1.899985,2.553616, -4.397165, -174.286599, 88....
+2026-03-12 15:37:50.627 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=insertAction | Info=Found PED positions for               position                                           waypoint
+0  movetoPEDLevelAngle  100.069256, 2.553616, -4.397165, -174.286599, ...
+1     approachPEDAngle  0.808123, -15.599979, 5.400013, -177.699995, 8...
+2      insertCardinPED  x=267.3, y=152.1, z=156.3, roll=-88.1, pitch=0...
+3  withdrawCardFromPED  x=183.5, y=102.1, z=156.3, roll=-88.1, pitch=0...
+2026-03-12 15:40:05.605 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1773355205_060e441a | queue_length=1 | priority=normal
+2026-03-12 15:40:25.625 | INFO     | robotic_arm.queue_status | REQUEST_RECEIVED_BY_ROBOT | card=amex | action=insert | deviceType=m440 | store=1051 | env=qa
+2026-03-12 15:40:25.625 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Info=Found slot: 1 for card: amex
+2026-03-12 15:40:25.625 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=getSlotForCard | Info=Found PED position: 4 for store: 1051 and env: qa
+2026-03-12 15:40:25.641 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=insertAction | Info=Found slot positions for cardSlot: 1
+                         position                                           waypoint
+0               approachSlotAngle  100.069256, 2.553616, -4.397165, -174.286599, ...
+1              reachForCardInSlot  x=-32.6, y=309.6, z=134.3, roll=-91.4, pitch=0...
+2                pullCardFromSlot  x=-36.4, y=240, z=134.8, roll=-91, pitch=0.5, ...
+3  apporachSlotOnDeviceLevelAngle  100.100024, -15.599979, 5.400013, -177.699995,...
+4                  KeepCardInSlot  x=-32.6, y=309.6, z=134.3, roll=-91.4, pitch=0...
+5                moveAwayfromSlot  x=-32.6, y=309.6, z=134.3, roll=-91.4, pitch=0...
+6             resetToHomePosition  1.899985,2.553616, -4.397165, -174.286599, 88....
+2026-03-12 15:40:25.652 | INFO     | robotic_arm.queue_status | GENERAL_INFO | MethodName=insertAction | Info=Found PED positions for PED: 4
+              position                                           waypoint
+0  movetoPEDLevelAngle  100.069256, 2.553616, -4.397165, -174.286599, ...
+1     approachPEDAngle  0.808123, -15.599979, 5.400013, -177.699995, 8...
+2      insertCardinPED  x=267.3, y=152.1, z=156.3, roll=-88.1, pitch=0...
+3  withdrawCardFromPED  x=183.5, y=102.1, z=156.3, roll=-88.1, pitch=0...
+2026-04-14 13:46:23.878 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1776199583_3c7ed4f7 | queue_length=1 | priority=normal
+2026-04-14 13:47:46.219 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1776199666_1f575af6 | queue_length=1 | priority=normal
+2026-04-14 13:48:35.977 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1776199715_cbbf0ed8 | queue_length=1 | priority=normal
+2026-04-14 13:50:06.258 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1776199806_cd0be4bc | queue_length=1 | priority=normal
+2026-04-14 14:19:06.548 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1776201546_9ad52a13 | queue_length=1 | priority=normal
+2026-04-14 14:21:04.197 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1776201664_a11521af | queue_length=1 | priority=normal
+2026-04-14 14:42:42.277 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1776202962_93b19cf8 | queue_length=1 | priority=normal
+2026-04-15 09:47:27.260 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1776271647_9e943938 | queue_length=1 | priority=normal
+2026-04-15 09:49:23.234 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1776271763_1e6e3d09 | queue_length=1 | priority=normal
+2026-04-15 10:01:48.084 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1776272508_49f828cb | queue_length=1 | priority=normal
+2026-04-15 10:05:05.438 | INFO     | robotic_arm.queue_status | REQUEST_QUEUED | request_id=req_1776272705_c0fc4fdd | queue_length=1 | priority=normal

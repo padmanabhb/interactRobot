@@ -1,0 +1,8 @@
+"slot","position","waypoint",
+"1","approachSlotAngle","100.069256, 2.553616, -4.397165, -174.286599, 88.076677, -89.501508"
+"1","reachForCardInSlot","x=-32.6, y=309.6, z=134.3, roll=-91.4, pitch=0, yaw=6.6, speed=150, wait=True"
+"1","pullCardFromSlot","x=-36.4, y=240, z=134.8, roll=-91, pitch=0.5, yaw=4.8, speed=150, wait=True"
+"1","apporachSlotOnDeviceLevelAngle","100.100024, -15.599979, 5.400013, -177.699995, 81.49998, -88.900017"
+"1","KeepCardInSlot","x=-32.6, y=309.6, z=134.3, roll=-91.4, pitch=0, yaw=6.6, speed=120, wait=True"
+"1","moveAwayfromSlot","x=-32.6, y=309.6, z=134.3, roll=-91.4, pitch=0, yaw=6.6, speed=120, wait=True"
+"1","resetToHomePosition","1.899985,2.553616, -4.397165, -174.286599, 88.076677, -89.501508"

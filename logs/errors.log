@@ -1,0 +1,100 @@
+2026-02-18 14:13:17.332 | ERROR    | robotic_arm.errors | VALIDATION_FAILED | error_code=INVALID_PARAMETER | details=Invalid 'type' value. Valid options: move, grip, release, rotate, stop
+2026-02-19 15:30:33.194 | ERROR    | robotic_arm.errors | VALIDATION_FAILED | error_code=INVALID_PARAMETER | details=Store '0019' is not listed in any environment configuration
+2026-02-24 14:25:52.182 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1771968352_fa4e62ce | error=log_request_receivedToRobot() missing 1 required positional argument: 'env' | total_time=0.0s
+2026-02-24 14:27:30.137 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1771968450_27d39977 | error=log_request_receivedToRobot() missing 1 required positional argument: 'env' | total_time=0.0s
+2026-02-24 14:28:23.387 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1771968503_8a4ba0d2 | error=[Errno 2] No such file or directory: 'card-slot-mapping.csv' | total_time=0.0s
+2026-02-24 15:27:03.240 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1771972023_e209538f | error=GetDataFromCSV.getCardPositions() missing 1 required positional argument: 'card' | total_time=0.0s
+2026-02-24 15:30:28.232 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1771972228_c28f4ad0 | error=GetDataFromCSV.getCardPositions() missing 1 required positional argument: 'card' | total_time=0.0s
+2026-02-24 15:32:36.497 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1771972356_88eafd38 | error=GetDataFromCSV.getCardPositions() missing 1 required positional argument: 'card' | total_time=0.0s
+2026-02-24 15:34:44.554 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1771972484_f09bd1e8 | error=GetDataFromCSV.getCardPositions() missing 1 required positional argument: 'card' | total_time=0.0s
+2026-02-24 16:02:52.607 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1771974172_6487d15e | error=can only concatenate str (not "NoneType") to str | total_time=0.0s
+2026-02-24 16:27:20.064 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1771975640_e18e05b5 | error=can only concatenate str (not "NoneType") to str | total_time=0.0s
+2026-02-24 16:32:01.749 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1771975921_feec1fca | error=can only concatenate str (not "NoneType") to str | total_time=0.0s
+2026-02-24 16:36:02.659 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1771976162_0658fb6e | error=CSV is missing required columns: wayPoint | total_time=0.0s
+2026-02-24 16:38:48.172 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1771976328_5d1f5840 | error=CSV is missing required columns: wayPoint | total_time=0.0s
+2026-02-24 16:42:02.024 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1771976522_ad6161c7 | error=CSV is missing required columns: waypoint | total_time=0.0s
+2026-02-26 14:46:17.295 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772142377_4addab32 | error=name 'xarm6' is not defined | total_time=0.0s
+2026-02-26 14:52:04.707 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772142724_249bcb52 | error=name 'xarm6' is not defined | total_time=0.0s
+2026-02-26 14:52:14.151 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772142734_c712d1ee | error=name 'xarm6' is not defined | total_time=0.0s
+2026-02-26 14:52:15.251 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772142735_e7fa89f4 | error=name 'xarm6' is not defined | total_time=0.0s
+2026-02-26 14:52:20.039 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772142740_9680bc72 | error=name 'xarm6' is not defined | total_time=0.0s
+2026-02-26 14:53:39.639 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772142819_9d6f89ad | error=name 'xarm6' is not defined | total_time=0.0s
+2026-02-26 14:53:42.199 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772142822_6946344d | error=name 'xarm6' is not defined | total_time=0.0s
+2026-02-26 14:55:39.299 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772142939_9a59b683 | error=name 'xarm6' is not defined | total_time=0.0s
+2026-02-26 14:55:41.048 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772142941_c71c2002 | error=name 'xarm6' is not defined | total_time=0.0s
+2026-02-26 14:55:43.102 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772142942_102c7447 | error=name 'xarm6' is not defined | total_time=0.1s
+2026-02-26 14:55:46.955 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772142946_656750d5 | error=name 'xarm6' is not defined | total_time=0.1s
+2026-02-26 14:55:51.668 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772142951_b0b800af | error=name 'xarm6' is not defined | total_time=0.0s
+2026-02-26 14:55:53.086 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772142953_a3f9647d | error=name 'xarm6' is not defined | total_time=0.0s
+2026-02-26 14:57:31.267 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772143051_e1d94f3b | error=name 'xarm6' is not defined | total_time=0.0s
+2026-02-26 14:57:32.585 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772143052_3146590e | error=name 'xarm6' is not defined | total_time=0.0s
+2026-02-26 14:57:45.438 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772143065_ec068b4a | error=name 'xarm6' is not defined | total_time=0.0s
+2026-02-26 14:58:21.309 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772143101_e816c168 | error=name 'xarm6' is not defined | total_time=0.0s
+2026-02-26 14:58:26.143 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772143106_4f7412c6 | error=name 'xarm6' is not defined | total_time=0.0s
+2026-02-26 14:58:27.924 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772143107_d8e31757 | error=name 'xarm6' is not defined | total_time=0.0s
+2026-02-26 14:58:31.177 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772143111_54722f88 | error=name 'xarm6' is not defined | total_time=0.0s
+2026-02-26 14:58:33.548 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772143113_480b47b1 | error=name 'xarm6' is not defined | total_time=0.0s
+2026-03-03 15:36:30.743 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772577390_e13b2c38 | error=name 'xarm6' is not defined | total_time=0.0s
+2026-03-03 15:36:35.816 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772577395_a397f93f | error=name 'xarm6' is not defined | total_time=0.0s
+2026-03-03 15:37:28.767 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772577448_135b99c8 | error=name 'xarm6' is not defined | total_time=0.0s
+2026-03-03 15:37:45.574 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772577465_905fe94d | error=name 'xarm6' is not defined | total_time=0.0s
+2026-03-03 15:38:45.399 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772577525_579ce3ad | error=name 'xarm6' is not defined | total_time=0.0s
+2026-03-03 15:39:31.220 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772577571_e35197e7 | error=name 'xarm6' is not defined | total_time=0.0s
+2026-03-03 15:39:32.484 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772577572_03726520 | error=name 'xarm6' is not defined | total_time=0.0s
+2026-03-03 15:39:35.251 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772577575_fc98d4ff | error=name 'xarm6' is not defined | total_time=0.0s
+2026-03-03 15:39:37.773 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772577577_6d6dc2f2 | error=name 'xarm6' is not defined | total_time=0.0s
+2026-03-03 15:39:52.407 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772577592_d86c8759 | error=name 'xarm6' is not defined | total_time=0.0s
+2026-03-03 15:40:00.067 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772577600_0b7b3ecb | error=name 'xarm6' is not defined | total_time=0.0s
+2026-03-03 15:40:05.737 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772577605_a40f3781 | error=name 'xarm6' is not defined | total_time=0.0s
+2026-03-03 15:40:12.646 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772577612_dcb33ebc | error=name 'xarm6' is not defined | total_time=0.0s
+2026-03-03 15:40:14.898 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772577614_0b5ce175 | error=name 'xarm6' is not defined | total_time=0.0s
+2026-03-03 15:58:45.529 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772578725_013142f9 | error=name 'xarm6' is not defined | total_time=0.0s
+2026-03-03 15:58:53.592 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772578733_58ddb96e | error=name 'xarm6' is not defined | total_time=0.0s
+2026-03-03 15:58:56.001 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772578736_3efd118f | error=name 'xarm6' is not defined | total_time=0.0s
+2026-03-04 15:12:44.072 | ERROR    | robotic_arm.errors | VALIDATION_FAILED | error_code=INVALID_PARAMETER | details=Store '0010' is not configured for environment 'stg'. Available for: qa
+2026-03-04 15:12:52.988 | ERROR    | robotic_arm.errors | VALIDATION_FAILED | error_code=INVALID_PARAMETER | details=Invalid 'env' value. Valid options: qa, stg
+2026-03-06 15:34:42.551 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772836462_50cf52be | error=GetDataFromCSV.getCardSlot() missing 1 required positional argument: 'card' | total_time=20.1s
+2026-03-06 15:36:07.458 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772836547_94375afa | error=GetDataFromCSV.getCardSlot() missing 1 required positional argument: 'card' | total_time=20.0s
+2026-03-06 15:40:32.157 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772836812_60616b21 | error=name 'cls' is not defined | total_time=20.0s
+2026-03-06 15:50:28.200 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772837408_6db6a121 | error=type object 'GetDataFromCSV' has no attribute 'getCardSlot' | total_time=20.0s
+2026-03-06 15:51:32.218 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772837472_41957bae | error=GetDataFromCSV.getCardSlot() missing 1 required positional argument: 'card' | total_time=20.0s
+2026-03-06 15:52:51.438 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772837551_4d72ac9c | error=GetDataFromCSV.getCardSlot() missing 1 required positional argument: 'card' | total_time=20.0s
+2026-03-06 15:53:29.292 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772837589_ea7a908c | error=GetDataFromCSV.getCardSlot() missing 1 required positional argument: 'card' | total_time=20.0s
+2026-03-06 15:57:07.041 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772837807_375386f4 | error='VISA' | total_time=20.0s
+2026-03-06 16:14:05.391 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772838825_66785d1c | error='VISA' | total_time=20.0s
+2026-03-06 16:17:26.424 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1772839026_fde9f18a | error='visa' | total_time=20.0s
+2026-03-09 13:27:16.162 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773088015_cbb54947 | error='visa' | total_time=20.2s
+2026-03-09 13:32:04.133 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773088304_30016a55 | error='visa' | total_time=20.0s
+2026-03-09 15:07:20.959 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773094020_fd9e7bfa | error='slot' | total_time=20.0s
+2026-03-09 15:08:03.091 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773094063_32353f3a | error='slot' | total_time=20.0s
+2026-03-11 16:26:25.709 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773271565_b3f46c4e | error=[Errno 2] No such file or directory: 'C:/Users/pabandi/OneDrive - Discount Tire/Padmanabh/Vision/Robotic Arm/interactRobot/app/data\\storeToPED.csv' | total_time=20.1s
+2026-03-11 16:29:21.448 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773271741_3a2b7269 | error=Can only use .str accessor with string values! | total_time=20.0s
+2026-03-11 16:31:31.745 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773271871_9754d775 | error=can only concatenate str (not "numpy.int64") to str | total_time=20.0s
+2026-03-11 16:35:42.189 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773272122_2c1fa72c | error='str' object has no attribute 'astype' | total_time=20.0s
+2026-03-11 16:37:52.940 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773272252_d20bce23 | error='str' object has no attribute 'astype' | total_time=20.0s
+2026-03-11 17:04:32.032 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773273852_a908786e | error='str' object has no attribute 'astype' | total_time=20.0s
+2026-03-11 17:05:52.659 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773273932_6a7204c0 | error='str' object has no attribute 'astype' | total_time=20.0s
+2026-03-11 17:10:08.642 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773274188_959a1806 | error='str' object has no attribute 'astype' | total_time=20.0s
+2026-03-11 17:11:56.002 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773274295_ae3bfd80 | error='str' object has no attribute 'astype' | total_time=20.0s
+2026-03-11 17:13:07.159 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773274367_7028c1d5 | error='str' object has no attribute 'astype' | total_time=20.0s
+2026-03-11 17:14:08.791 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773274428_2b63025d | error=single positional indexer is out-of-bounds | total_time=20.0s
+2026-03-11 17:16:01.477 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773274541_3ee0958d | error=can only concatenate str (not "numpy.int64") to str | total_time=20.0s
+2026-03-11 17:17:30.768 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773274630_b15b9727 | error='str' object has no attribute 'astype' | total_time=20.0s
+2026-03-12 13:58:39.616 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773349099_c856dace | error='str' object has no attribute 'astype' | total_time=20.2s
+2026-03-12 14:01:57.523 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773349297_23e91a8b | error='str' object has no attribute 'astype' | total_time=20.0s
+2026-03-12 14:09:23.023 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773349742_9869f011 | error='str' object has no attribute 'astype' | total_time=20.0s
+2026-03-12 14:10:55.079 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773349835_7ca14e10 | error='str' object has no attribute 'astype' | total_time=20.0s
+2026-03-12 14:12:58.750 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773349958_cbd3a2ef | error='str' object has no attribute 'astype' | total_time=20.0s
+2026-03-12 14:15:24.156 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773350104_f02fc840 | error='str' object has no attribute 'astype' | total_time=20.0s
+2026-03-12 14:22:38.391 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773350538_ffc82224 | error='str' object has no attribute 'astype' | total_time=20.0s
+2026-03-12 14:23:18.346 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773350578_01418e8c | error='str' object has no attribute 'astype' | total_time=20.0s
+2026-03-12 15:03:57.469 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773353017_38170ca8 | error='str' object has no attribute 'astype' | total_time=20.0s
+2026-03-12 15:06:17.534 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773353157_5aa17606 | error='str' object has no attribute 'astype' | total_time=20.0s
+2026-03-12 15:07:30.345 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773353230_59a3513e | error=can only concatenate str (not "numpy.int64") to str | total_time=20.0s
+2026-03-12 15:09:18.585 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773353338_d4e8c77b | error=Insert.insertAction() missing 2 required positional arguments: 'cardSlot' and 'ped' | total_time=20.0s
+2026-03-12 15:10:45.131 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773353425_d4eeb223 | error=Insert.insertAction() missing 1 required positional argument: 'ped' | total_time=20.0s
+2026-03-12 15:12:10.320 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773353510_8809864c | error=Insert.insertAction() missing 1 required positional argument: 'ped' | total_time=20.0s
+2026-03-12 15:14:28.800 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773353648_6613baf5 | error=[Errno 2] No such file or directory: 'C:/Users/pabandi/OneDrive - Discount Tire/Padmanabh/Vision/Robotic Arm/interactRobot/app/data\\slotPositionMapping.csv' | total_time=20.0s
+2026-03-12 15:15:42.199 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773353716_d37e6c0d | error=type object 'Config' has no attribute 'EXECUTION_DELAY_SECONDS' | total_time=25.3s
+2026-03-12 15:19:12.916 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773353927_3d8d2ac8 | error=type object 'Config' has no attribute 'EXECUTION_DELAY_SECONDS' | total_time=25.2s
+2026-03-12 15:32:08.573 | ERROR    | robotic_arm.errors | EXECUTION_FAILED | request_id=req_1773354708_36bcbad6 | error=can only concatenate str (not "numpy.int64") to str | total_time=20.0s

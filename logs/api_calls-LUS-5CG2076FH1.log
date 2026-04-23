@@ -1,0 +1,88 @@
+2026-02-18 14:08:15.557 | INFO     | robotic_arm.api_calls | API_CALL | method=GET | endpoint=/api/v1/health | ip=127.0.0.1 | status=200 | request_id=None
+2026-02-18 14:08:48.640 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=0
+2026-02-18 14:08:48.643 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771448928_4f56525c | ped=pedestal1 | card=card_A | type=move
+2026-02-18 14:09:17.694 | INFO     | robotic_arm.api_calls | API_CALL | method=GET | endpoint=/api/v1/queue/status | ip=127.0.0.1 | status=200 | request_id=None
+2026-02-18 14:09:39.561 | INFO     | robotic_arm.api_calls | API_CALL | method=GET | endpoint=/api/v1/request/req_1771448928_4f56525c | ip=127.0.0.1 | status=200 | request_id=req_1771448928_4f56525c
+2026-02-18 14:12:40.714 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=0
+2026-02-18 14:12:40.715 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771449160_cb3e2ffe | ped=test_ped | card=test_card | type=move
+2026-02-18 14:12:51.897 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=0
+2026-02-18 14:12:51.900 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771449171_943a474d | ped=test_ped | card=test_card | type=move
+2026-02-18 14:22:26.800 | INFO     | robotic_arm.api_calls | API_CALL | method=GET | endpoint=/api/v1/health | ip=127.0.0.1 | status=200 | request_id=None
+2026-02-18 14:23:50.572 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=500 | request_id=None
+2026-02-18 14:24:14.977 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=500 | request_id=None
+2026-02-18 14:24:42.300 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=0
+2026-02-18 14:24:42.302 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771449882_c274e77b | ped=p1 | card=c1 | type=move
+2026-02-18 14:47:43.778 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=0
+2026-02-18 14:47:43.780 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771451263_3404704e | ped=p1 | card=c1 | type=move
+2026-02-18 14:49:13.236 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=0
+2026-02-18 14:49:13.237 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771451353_63fa9124 | ped=p1 | card=c1 | type=move
+2026-02-18 14:52:38.831 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=0
+2026-02-18 14:52:38.832 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771451558_092ea4f2 | ped=p1 | card=c1 | type=move
+2026-02-18 14:55:15.374 | INFO     | robotic_arm.api_calls | API_CALL | method=GET | endpoint=/api/v1/request/req_1771451263_3404704e | ip=127.0.0.1 | status=200 | request_id=req_1771451263_3404704e
+2026-02-18 14:55:32.767 | INFO     | robotic_arm.api_calls | API_CALL | method=GET | endpoint=/api/v1/request/req_1771451263_3404704e | ip=127.0.0.1 | status=200 | request_id=req_1771451263_3404704e
+2026-02-18 14:57:20.283 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=0
+2026-02-18 14:57:20.284 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771451840_302528f0 | ped=new_test | card=new_card | type=grip
+2026-02-18 14:57:47.995 | INFO     | robotic_arm.api_calls | API_CALL | method=GET | endpoint=/api/v1/request/req_1771451840_302528f0 | ip=127.0.0.1 | status=200 | request_id=req_1771451840_302528f0
+2026-02-18 15:01:16.491 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=0
+2026-02-18 15:01:16.494 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771452076_a05b672b | ped=retail_store | card=card_A | type=move
+2026-02-18 15:04:39.225 | INFO     | robotic_arm.api_calls | API_CALL | method=GET | endpoint=/api/v1/request/req_1771452076_a05b672b | ip=127.0.0.1 | status=200 | request_id=req_1771452076_a05b672b
+2026-02-18 15:06:25.696 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=0
+2026-02-18 15:06:25.697 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771452385_7841ead7 | ped=p1 | card=c1 | type=move
+2026-02-18 15:07:26.244 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=0
+2026-02-18 15:07:26.247 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771452446_5cd87392 | ped=p1 | card=c1 | type=move
+2026-02-18 15:08:16.804 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=0
+2026-02-18 15:08:16.805 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771452496_6e524d53 | ped=p1 | card=c1 | type=move
+2026-02-18 15:10:16.035 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=0
+2026-02-18 15:10:16.037 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771452616_e2212319 | ped=p1 | card=c1 | type=move
+2026-02-18 15:14:32.586 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=0
+2026-02-18 15:14:32.587 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771452872_b3e84f06 | ped=store_50 | card=checkout_lane | type=move
+2026-02-18 15:14:32.595 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=0
+2026-02-18 15:14:32.596 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771452872_a92f2fed | ped=store_100 | card=returns | type=grip
+2026-02-18 15:14:32.603 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=0
+2026-02-18 15:14:32.603 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771452872_32c16ff6 | ped=basic | card=simple | type=rotate
+2026-02-18 15:14:34.609 | INFO     | robotic_arm.api_calls | API_CALL | method=GET | endpoint=/api/v1/request/req_1771452872_b3e84f06 | ip=127.0.0.1 | status=200 | request_id=req_1771452872_b3e84f06
+2026-02-18 15:14:34.617 | INFO     | robotic_arm.api_calls | API_CALL | method=GET | endpoint=/api/v1/request/req_1771452872_32c16ff6 | ip=127.0.0.1 | status=200 | request_id=req_1771452872_32c16ff6
+2026-02-18 15:20:29.670 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=0
+2026-02-18 15:20:29.673 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771453229_4c9eefd5 | ped=p1 | card=c1 | type=move
+2026-02-18 15:22:46.574 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=1
+2026-02-18 15:22:46.576 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771453366_e4484c3d | ped=p1 | card=c1 | type=move
+2026-02-18 15:25:20.621 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=0
+2026-02-18 15:25:20.623 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771453520_edf49f64 | ped=p1 | card=c1 | type=move
+2026-02-18 15:26:05.447 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=0
+2026-02-18 15:26:05.448 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771453565_4adf03e3 | ped=p1 | card=c1 | type=move
+2026-02-18 15:27:48.836 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=0
+2026-02-18 15:27:48.839 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771453668_d3c0e97d | ped=p1 | card=c1 | type=move
+2026-02-18 15:28:50.988 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=0
+2026-02-18 15:28:50.989 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771453730_d77f0a89 | ped=p1 | card=c1 | type=move
+2026-02-18 15:31:38.173 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=0
+2026-02-18 15:31:38.174 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771453898_fcfc0adb | ped=p1 | card=c1 | type=move
+2026-02-18 15:34:01.445 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=0
+2026-02-18 15:34:01.446 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771454041_0959e66e | ped=p1 | card=c1 | type=move
+2026-02-18 15:34:47.884 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=0
+2026-02-18 15:34:47.885 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771454087_e4045777 | ped=store_50 | card=checkout_lane | type=move
+2026-02-18 15:34:47.893 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=0
+2026-02-18 15:34:47.894 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771454087_cf953a74 | ped=store_100 | card=returns | type=grip
+2026-02-18 15:34:47.899 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=0
+2026-02-18 15:34:47.899 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771454087_366e208f | ped=basic | card=simple | type=rotate
+2026-02-18 15:34:49.903 | INFO     | robotic_arm.api_calls | API_CALL | method=GET | endpoint=/api/v1/request/req_1771454087_e4045777 | ip=127.0.0.1 | status=200 | request_id=req_1771454087_e4045777
+2026-02-18 15:34:49.911 | INFO     | robotic_arm.api_calls | API_CALL | method=GET | endpoint=/api/v1/request/req_1771454087_366e208f | ip=127.0.0.1 | status=200 | request_id=req_1771454087_366e208f
+2026-02-18 15:36:26.416 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=0
+2026-02-18 15:36:26.418 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771454186_ee410d6b | ped=test | card=test | type=move
+2026-02-18 15:50:16.348 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=0
+2026-02-18 15:50:16.349 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771455016_d1bae4db | ped=test | card=test | type=move
+2026-02-18 15:50:16.357 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=0
+2026-02-18 15:50:16.358 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771455016_d1bae4db | ped=test | card=test | type=move
+2026-02-18 15:50:16.364 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=0
+2026-02-18 15:50:16.365 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771455016_d1bae4db | ped=test | card=test | type=move
+2026-02-18 15:56:47.482 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=1
+2026-02-18 15:56:47.484 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771455407_8a7a1199 | ped=test | card=test | type=move
+2026-02-18 15:56:47.489 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=0
+2026-02-18 15:56:47.490 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771455407_8a7a1199 | ped=test | card=test | type=move
+2026-02-18 15:56:47.495 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=0
+2026-02-18 15:56:47.496 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771455407_8a7a1199 | ped=test | card=test | type=move
+2026-02-18 16:12:56.243 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=2
+2026-02-18 16:12:56.250 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771456376_79c35a74 | ped=p1 | card=c1 | type=move
+2026-02-18 16:13:17.276 | INFO     | robotic_arm.api_calls | VALIDATION_PASSED | request_id=pending | execution_time_ms=0
+2026-02-18 16:13:17.279 | INFO     | robotic_arm.api_calls | API_CALL | method=POST | endpoint=/api/v1/arm/control | ip=127.0.0.1 | status=201 | request_id=req_1771456397_0e59bcdb | ped=p1 | card=c1 | type=move
+2026-02-18 16:13:26.606 | INFO     | robotic_arm.api_calls | API_CALL | method=GET | endpoint=/api/v1/health | ip=127.0.0.1 | status=200 | request_id=None
+2026-02-26 15:30:59.646 | INFO     | robotic_arm.api_calls | API_CALL | method=GET | endpoint=/api/v1/health | ip=127.0.0.1 | status=200 | request_id=None

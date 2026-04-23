@@ -1,0 +1,5 @@
+"ped","position","waypoint",
+"4","movetoPEDLevelAngle","100.069256, 2.553616, -4.397165, -174.286599, 88.076677, -89.501508"
+"4","approachPEDAngle","0.808123, -15.599979, 5.400013, -177.699995, 81.49998, -88.900017"
+"4","insertCardinPED","x=267.3, y=152.1, z=156.3, roll=-88.1, pitch=0.9, yaw=-62,speed=150, wait=True"
+"4","withdrawCardFromPED","x=183.5, y=102.1, z=156.3, roll=-88.1, pitch=0.9, yaw=-62,speed=150, wait=True"

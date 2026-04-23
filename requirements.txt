@@ -1,0 +1,10 @@
+Flask==2.3.0
+Flask-Cors==4.0.0
+requests==2.31.0
+pyserial==3.5
+python-dotenv==1.0.0
+gunicorn==21.2.0
+pandas
+xarm-python-sdk
+depthai
+opencv-pythons

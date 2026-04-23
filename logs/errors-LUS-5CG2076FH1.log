@@ -1,0 +1,8 @@
+2026-02-18 14:13:17.332 | ERROR    | robotic_arm.errors | VALIDATION_FAILED | error_code=INVALID_PARAMETER | details=Invalid 'type' value. Valid options: move, grip, release, rotate, stop
+2026-02-26 15:30:59.815 | ERROR    | robotic_arm.errors | VALIDATION_FAILED | error_code=INVALID_PARAMETER | details=Missing required fields: ped, type
+2026-02-26 15:31:00.357 | ERROR    | robotic_arm.errors | VALIDATION_FAILED | error_code=INVALID_PARAMETER | details=Missing required fields: ped, type
+2026-02-26 15:31:00.917 | ERROR    | robotic_arm.errors | VALIDATION_FAILED | error_code=INVALID_PARAMETER | details=Missing required fields: ped, type
+2026-02-26 15:31:01.452 | ERROR    | robotic_arm.errors | VALIDATION_FAILED | error_code=INVALID_PARAMETER | details=Missing required fields: ped, type
+2026-02-26 15:31:01.989 | ERROR    | robotic_arm.errors | VALIDATION_FAILED | error_code=INVALID_PARAMETER | details=Missing required fields: ped, type
+2026-02-26 16:52:10.810 | ERROR    | robotic_arm.errors | VALIDATION_FAILED | error_code=INVALID_PARAMETER | details=Missing required fields: ped, type
+2026-02-26 16:52:13.157 | ERROR    | robotic_arm.errors | VALIDATION_FAILED | error_code=INVALID_PARAMETER | details=Missing required fields: ped, type
